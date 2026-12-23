@@ -2,7 +2,7 @@ spring:
   application:
     name: document-service
   datasource:
-    url: jdbc:postgresql://localhost:5435/documentdb
+    url: jdbc:postgresql://localhost:5436/documentdb
     username: document_user
     password: T0byt081*
   jpa:
@@ -14,7 +14,7 @@ spring:
     show-sql: true
 
 server:
-  port: 8083
+  port: 8084
 
 management:
   endpoints:
